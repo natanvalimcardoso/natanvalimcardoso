@@ -1,68 +1,22 @@
-<h1 align="center">Bem vindo! <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="35px" height="35px"></h1>
+# Natan Valim
 
-<h3 align="center"> Um desenvolvedor apaixonado pelo mobile com Flutter!!! </h3>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=natanvalimcardoso&label=Profile%20views&color=0e75b6&style=flat" alt="natan" /> </p>
+AI Engineer na Ambanga Technologies e dev Flutter no squad de investimentos da Bemol.
 
-<br/>
+Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas, e foi amor à primeira vista. Depois virei full stack, com Go e .NET no backend, e foi nesse caminho que a IA tomou conta. Hoje construo features de IA que vão para produção (agentes, RAG e evals) e ajudo os times a trabalhar com ela.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Desde meus primeiros projetos com Flutter, descobri que transformar ideias em aplicativos bem feitos me dá uma sensação única de realização. Aos 24 anos, acumulo mais de 4 anos dedicados ao desenvolvimento mobile com Flutter, atendendo Android, iOS e Web com foco em desempenho, qualidade visual e fidelidade ao Figma (que também domino).
+## Alguns resultados
 
-Liderei o desenvolvimento do Mobo, cuidando da CI/CD no Codemagic, integração com APIs e testes automatizados. Também contribuí em projetos como EasyAba e Iziline, e trabalhei como freelancer em soluções completas para Voxer e Expert‑Vision (Seu Curso Digital, Beharv, Botanic), além de dar continuidade a sistemas existentes.
+- Fiz sozinho o reconhecimento do PicsOfMe, que acha a pessoa nas fotos do evento pela roupa, pelo carro ou por um texto na foto, e levei do laboratório à produção em uma semana, cuidando de mobile, backend e infra.
+- No extrator de PDFs de imóveis, troquei o Gemini (cerca de 60% de acerto) pelos modelos da Anthropic, com o Opus como juiz nos evals e guardrails contra prompt injection. Hoje ele acerta 100% dos PDFs reais da empresa.
+- O harness de IA que montei roda em 5 projetos da Ambanga: o contexto de regras caiu de 35k para 6,8k tokens, e a assertividade subiu de 89% para 97%.
+- Na Bemol, com evals no mesmo commit, as entregas aprovadas passaram de 2 para 6 em 6, gastando 72% menos tokens por entrega aprovada.
 
-Cada projeto traz seus desafios — especialmente ao lidar com código legado. Isso me ensinou a ser paciente, pensar estrategicamente e buscar refatorações conscientes e sustentáveis (Sempre estou de olho nas atualizações do Flutter, novos padrões e possíveis melhorias.
+Antes disso passei pela Petize (BLoC, do Figma para o código) e pela Dragon/MOBO, onde reescrevi o app do zero com as features cobertas por testes, integrei pagamentos e deixei o CI/CD 15% mais rápido. Nos freelas para a Voxer e a ExpertVision, baixei a internacionalização de 15s para 1s.
 
-Tenho experiência sólida com Clean Architecture, gerenciamento de estado (BLoC, Provider, Modular, Change Notifier, Value Notifier...), injeção de dependências com GetIt, Modular além de domínio em testes (unitários, widget e integração) e na transformação de designs Figma em interfaces intuitivas e acessíveis.
+## Stack
 
-Sou graduado em Análise e Desenvolvimento de Sistemas e estou sempre aprendendo novas arquiteturas, metodologias e ferramentas para escrever códigos mais limpos e eficientes.
+Flutter, Dart, Go, .NET, PHP e Python. Em IA, trabalho com LLMs, agentes, RAG, evals, MCP, context engineering e spec-driven development.
 
-Se você busca alguém que gosta de ensinar sobre o Flutter, entrega projetos com qualidade, tem comprometimento e ama o que faz, vamos conversar!
+## Contato
 
-natancardosovalim@gmail.com | +55 48 99174 9818 | linktr.ee/natanvalim
-
-
-<br/>
-  <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="500" height="320" />
-  
-   <h3> Sobre mim: </h3>
-
-- 💬 Desenvolvedor Flutter Pleno.
-
-- 📫 Email: **natanvalimcardoso@hotmail.com**.
-
-- 🔭 Sempre nos estudos sobre o **Flutter e Dart**.
-
-- 🌳 Contato: **https://linktr.ee/natanvalim**.
-
-- 👨‍🎓 Formado em Análise e Desenvolvimento de Sistemas na **ULBRA**.
-
-<br/>
-<br/>
-<br/>
-
-<h1 align="center"> Linguagem e Ferramentas:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/macagua/macagua/blob/master/assets/img/icons/handshake.gif" height="32px" alt="Connect with me" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Conecte-se comigo</h1>
-
-<div>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="js" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="js" width="40" height="40" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="js" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="javascript" width="40" height="40"/>
-<a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png" width="45" height="45"/> </a>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="dart" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href = "https://www.linkedin.com/in/natan-valim-650686208/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-<a href = "https://www.facebook.com/natanvalim.cardoso/"><img src="https://img.icons8.com/fluent/48/000000/facebook.png"/></a>
-<a href = "https://www.instagram.com/natan_valim15/?hl=pt-br"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-
-
-
-<br/>
-<br/>
-  
-<h1 align="center"> My Github Stats </h1>
-  
- 
-
- <p align="center"> <i>"You have to wake up each morning with determination if you intend to go to bed with satisfaction..."</i> </p>
+natancardosovalim@gmail.com · [LinkedIn](https://www.linkedin.com/in/natan-valim-650686208/)
