@@ -5,7 +5,7 @@
 
 <br/>
 
-Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas, e foi amor à primeira vista. Depois virei full stack, com Go e .NET no backend, e foi nesse caminho que a IA tomou conta. Hoje construo features de IA que vão para produção (agentes, RAG e evals) e ajudo os times a trabalhar com ela.
+Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas, e foi amor à primeira vista. Depois virei full stack, com Go e .NET no backend, e foi nesse caminho que a IA tomou conta. Hoje sou AI Engineer e ensino os times a trabalhar com IA.
 
 <br/>
 <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="500" height="320" />
@@ -14,7 +14,7 @@ Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas,
 
 - 💬 AI Engineer e dev Flutter.
 
-- 🤖 Construo agentes de IA, RAG e evals que vão para produção.
+- 🤖 Trabalho com agentes de IA, RAG, evals e MCP.
 
 - 📫 Email: **natancardosovalim@gmail.com**.
 
