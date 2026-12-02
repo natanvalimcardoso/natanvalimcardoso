@@ -54,7 +54,6 @@ Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas,
 <p align="center">
   <a href="https://www.linkedin.com/in/natan-valim-650686208/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png" alt="LinkedIn"/></a>
   <a href="mailto:natancardosovalim@gmail.com"><img src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email"/></a>
-  <a href="https://www.facebook.com/natanvalim.cardoso/"><img src="https://img.icons8.com/fluent/48/000000/facebook.png" alt="Facebook"/></a>
   <a href="https://www.instagram.com/natan_valim15/?hl=pt-br"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png" alt="Instagram"/></a>
 </p>
 
