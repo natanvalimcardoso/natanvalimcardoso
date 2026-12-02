@@ -7,13 +7,6 @@
 
 Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas, e foi amor à primeira vista. Depois virei full stack, com Go e .NET no backend, e foi nesse caminho que a IA tomou conta. Hoje construo features de IA que vão para produção (agentes, RAG e evals) e ajudo os times a trabalhar com ela.
 
-- Fiz sozinho o reconhecimento do PicsOfMe, que acha a pessoa nas fotos do evento pela roupa, pelo carro ou por um texto na foto, e levei do laboratório à produção em uma semana, cuidando de mobile, backend e infra.
-- No extrator de PDFs de imóveis, troquei o Gemini (cerca de 60% de acerto) pelos modelos da Anthropic, com o Opus como juiz nos evals e guardrails contra prompt injection. Hoje ele acerta 100% dos PDFs reais da empresa.
-- O harness de IA que montei roda em 5 projetos da Ambanga: o contexto de regras caiu de 35k para 6,8k tokens, e a assertividade subiu de 89% para 97%.
-- Na Bemol, com evals no mesmo commit, as entregas aprovadas passaram de 2 para 6 em 6, gastando 72% menos tokens por entrega aprovada.
-
-Antes disso passei pela Petize (BLoC, do Figma para o código) e pela Dragon/MOBO, onde reescrevi o app do zero com as features cobertas por testes, integrei pagamentos e deixei o CI/CD 15% mais rápido. Nos freelas para a Voxer e a ExpertVision, baixei a internacionalização de 15s para 1s.
-
 <br/>
 <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="500" height="320" />
 
@@ -21,13 +14,9 @@ Antes disso passei pela Petize (BLoC, do Figma para o código) e pela Dragon/MOB
 
 - 💬 AI Engineer e dev Flutter.
 
-- 💼 Hoje na **Ambanga** e na **Bemol**.
-
 - 🤖 Construo agentes de IA, RAG e evals que vão para produção.
 
 - 📫 Email: **natancardosovalim@gmail.com**.
-
-- 🌳 Contato: **https://linktr.ee/natanvalim**.
 
 - 👨‍🎓 Formado em Análise e Desenvolvimento de Sistemas na **ULBRA**.
 
@@ -65,7 +54,6 @@ Antes disso passei pela Petize (BLoC, do Figma para o código) e pela Dragon/MOB
 <p align="center">
   <a href="https://www.linkedin.com/in/natan-valim-650686208/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png" alt="LinkedIn"/></a>
   <a href="mailto:natancardosovalim@gmail.com"><img src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email"/></a>
-  <a href="https://linktr.ee/natanvalim"><img src="https://img.icons8.com/fluent/48/000000/link.png" alt="Linktree"/></a>
   <a href="https://www.facebook.com/natanvalim.cardoso/"><img src="https://img.icons8.com/fluent/48/000000/facebook.png" alt="Facebook"/></a>
   <a href="https://www.instagram.com/natan_valim15/?hl=pt-br"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png" alt="Instagram"/></a>
 </p>
@@ -76,9 +64,6 @@ Antes disso passei pela Petize (BLoC, do Figma para o código) e pela Dragon/MOB
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=natanvalimcardoso&theme=default" alt="GitHub stats" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=natanvalimcardoso&locale=pt_BR" alt="GitHub streak" />
 </p>
 
 <p align="center"><i>"You have to wake up each morning with determination if you intend to go to bed with satisfaction..."</i></p>
