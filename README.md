@@ -60,10 +60,4 @@ Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas,
 
 <br/>
 
-<h1 align="center">My Github Stats</h1>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=natanvalimcardoso&theme=default" alt="GitHub stats" />
-</p>
-
 <p align="center"><i>"You have to wake up each morning with determination if you intend to go to bed with satisfaction..."</i></p>
