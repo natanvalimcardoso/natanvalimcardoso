@@ -1,10 +1,11 @@
-# Natan Valim
+<h1 align="center">Bem vindo! <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="35px" height="35px"></h1>
 
-AI Engineer na Ambanga Technologies e dev Flutter no squad de investimentos da Bemol.
+<h3 align="center">AI Engineer | Mobile Software Engineer | LLMs, AI Agents, RAG, Evals</h3>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=natanvalimcardoso&label=Profile%20views&color=0e75b6&style=flat" alt="natan" /></p>
+
+<br/>
 
 Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas, e foi amor à primeira vista. Depois virei full stack, com Go e .NET no backend, e foi nesse caminho que a IA tomou conta. Hoje construo features de IA que vão para produção (agentes, RAG e evals) e ajudo os times a trabalhar com ela.
-
-## Alguns resultados
 
 - Fiz sozinho o reconhecimento do PicsOfMe, que acha a pessoa nas fotos do evento pela roupa, pelo carro ou por um texto na foto, e levei do laboratório à produção em uma semana, cuidando de mobile, backend e infra.
 - No extrator de PDFs de imóveis, troquei o Gemini (cerca de 60% de acerto) pelos modelos da Anthropic, com o Opus como juiz nos evals e guardrails contra prompt injection. Hoje ele acerta 100% dos PDFs reais da empresa.
@@ -13,10 +14,69 @@ Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas,
 
 Antes disso passei pela Petize (BLoC, do Figma para o código) e pela Dragon/MOBO, onde reescrevi o app do zero com as features cobertas por testes, integrei pagamentos e deixei o CI/CD 15% mais rápido. Nos freelas para a Voxer e a ExpertVision, baixei a internacionalização de 15s para 1s.
 
-## Stack
+<br/>
+<img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="500" height="320" />
 
-Flutter, Dart, Go, .NET, PHP e Python. Em IA, trabalho com LLMs, agentes, RAG, evals, MCP, context engineering e spec-driven development.
+<h3>Sobre mim:</h3>
 
-## Contato
+- 💬 AI Engineer na **Ambanga Technologies** e dev Flutter no squad de investimentos da **Bemol**.
 
-natancardosovalim@gmail.com · [LinkedIn](https://www.linkedin.com/in/natan-valim-650686208/)
+- 🤖 Construo agentes de IA, RAG e evals que vão para produção.
+
+- 📫 Email: **natancardosovalim@gmail.com**.
+
+- 🌳 Contato: **https://linktr.ee/natanvalim**.
+
+- 👨‍🎓 Formado em Análise e Desenvolvimento de Sistemas na **ULBRA**.
+
+<br clear="right"/>
+<br/>
+
+<h1 align="center">Linguagens e Ferramentas</h1>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" title="Dart" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" alt="Go" title="Go" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" title="PHP" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" title="Firebase" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40"/>
+</p>
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/claude" alt="Claude" title="Claude" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/anthropic" alt="Anthropic" title="Anthropic" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol" alt="MCP" title="MCP (Model Context Protocol)" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/notion" alt="Notion" title="Notion" width="40" height="40"/>
+</p>
+<p align="center"><sub>LLMs · Agentes de IA · RAG · Evals · MCP · Context engineering · Spec-driven development</sub></p>
+
+<br/>
+
+<h1 align="center"><img src="https://raw.githubusercontent.com/macagua/macagua/master/assets/img/icons/handshake.gif" height="32px" alt="Conecte-se comigo" /> Conecte-se comigo</h1>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/natan-valim-650686208/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png" alt="LinkedIn"/></a>
+  <a href="mailto:natancardosovalim@gmail.com"><img src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email"/></a>
+  <a href="https://linktr.ee/natanvalim"><img src="https://img.icons8.com/fluent/48/000000/link.png" alt="Linktree"/></a>
+  <a href="https://www.facebook.com/natanvalim.cardoso/"><img src="https://img.icons8.com/fluent/48/000000/facebook.png" alt="Facebook"/></a>
+  <a href="https://www.instagram.com/natan_valim15/?hl=pt-br"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png" alt="Instagram"/></a>
+</p>
+
+<br/>
+
+<h1 align="center">My Github Stats</h1>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=natanvalimcardoso&theme=default" alt="GitHub stats" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=natanvalimcardoso&locale=pt_BR" alt="GitHub streak" />
+</p>
+
+<p align="center"><i>"You have to wake up each morning with determination if you intend to go to bed with satisfaction..."</i></p>
