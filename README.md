@@ -5,6 +5,8 @@
 
 <br/>
 
+Cresci ouvindo que "se você faz o que ama, nunca será trabalho", e foi com essa ideia que mergulhei de cabeça no desenvolvimento.
+
 Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas, e foi amor à primeira vista. Depois virei full stack, com Go e .NET no backend, e foi nesse caminho que a IA tomou conta. Hoje sou AI Engineer e construo features de IA que vão para produção (agentes, RAG e evals), além de ensinar os times a trabalhar com ela.
 
 <br/>
