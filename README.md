@@ -19,7 +19,9 @@ Antes disso passei pela Petize (BLoC, do Figma para o código) e pela Dragon/MOB
 
 <h3>Sobre mim:</h3>
 
-- 💬 AI Engineer na **Ambanga Technologies** e dev Flutter no squad de investimentos da **Bemol**.
+- 💬 AI Engineer e dev Flutter.
+
+- 💼 Hoje na **Ambanga** e na **Bemol**.
 
 - 🤖 Construo agentes de IA, RAG e evals que vão para produção.
 
@@ -50,9 +52,9 @@ Antes disso passei pela Petize (BLoC, do Figma para o código) e pela Dragon/MOB
 
 <p align="center">
   <img src="https://cdn.simpleicons.org/claude" alt="Claude" title="Claude" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/anthropic" alt="Anthropic" title="Anthropic" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/modelcontextprotocol" alt="MCP" title="MCP (Model Context Protocol)" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/notion" alt="Notion" title="Notion" width="40" height="40"/>
+  <img src="https://cdn.simpleicons.org/anthropic/191919/ffffff" alt="Anthropic" title="Anthropic" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/modelcontextprotocol/191919/ffffff" alt="MCP" title="MCP (Model Context Protocol)" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/notion/191919/ffffff" alt="Notion" title="Notion" width="40" height="40"/>
 </p>
 <p align="center"><sub>LLMs · Agentes de IA · RAG · Evals · MCP · Context engineering · Spec-driven development</sub></p>
 
