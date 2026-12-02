@@ -7,7 +7,30 @@
 
 Cresci ouvindo que "se você faz o que ama, nunca será trabalho", e foi com essa ideia que mergulhei de cabeça no desenvolvimento.
 
-Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas, e foi amor à primeira vista. Depois virei full stack, com Go e .NET no backend, e foi nesse caminho que a IA tomou conta. Hoje sou AI Engineer e construo features de IA que vão para produção (agentes, RAG e evals), além de ensinar os times a trabalhar com ela.
+Comecei no Flutter ainda na faculdade de Análise e Desenvolvimento de Sistemas, e foi amor à primeira vista. Depois virei full stack, com Go e .NET no backend, e foi nesse caminho que a IA tomou conta. Hoje sou AI Engineer e construo features de IA que vão para produção (agentes, RAG e evals), além de ensinar os times a trabalhar com ela. Veja como cheguei até aqui:
+
+**Petize, Dragon e freelas**
+
+- Na Petize, trouxe os padrões de BLoC e virei o responsável por levar os layouts do Figma para o código, pixel a pixel
+- Na Dragon, três dos quatro devs saíram e reescrevi o projeto inteiro do zero. Cobri as features inteiras com testes, liderei os pagamentos e deixei cada build do CI/CD 15% mais rápido
+- Indicado por ex-colegas, padronizei a arquitetura na Voxer e na ExpertVision, treinei uma júnior e um estagiário e baixei o carregamento da internacionalização de 15 segundos para 1
+
+**Bemol, o desafio no mobile**
+
+- Sou o único dev Flutter do squad de investimentos, escrevi o guia de padrões que virou referência do time e, ainda no começo, fui convidado para o CoE (Centro de Excelência)
+- Criei o harness de IA do app e, em evals rodados no mesmo commit, a IA foi de 2 para 6 entregas aprovadas em 6, gastando 72% menos tokens por entrega aprovada
+- Liguei os fluxos internos da empresa aos agentes via MCP (RAG agêntico), para cada agente buscar só o que precisa
+
+**Ambanga, onde a IA virou o centro do trabalho, onde novamente fui indicado por colegas**
+
+- Desenvolvi sozinho o reconhecimento do PicsOfMe, que acha a pessoa nas fotos do evento pela roupa, pelo carro ou pelo texto na foto. Do laboratório à produção foi 1 semana, no mobile, no backend e na infra
+- Criei o extrator de PDFs de imóveis. Troquei o Gemini, que acertava uns 60%, pelos modelos da Anthropic, usei o Opus como juiz (evals), coloquei guardrails contra prompt injection e cheguei a 100% nos PDFs reais da empresa
+- Criei um harness de IA que roda em 5 projetos, com o contexto de regras caindo de 35k para 6,8k tokens e a assertividade subindo de 89% para 97%
+- Ajudei a recomeçar do zero uma plataforma com mais de 3 anos de código legado, e em poucos meses o produto novo estava 3x melhor
+
+Mais do que escrever código, gosto de ensinar, ajudo times em IA e spec-driven e vivo compartilhando atalhos, padrões e boas práticas. Se você tem um desafio que vai me fazer crescer, pode me chamar!
+
+📧 natancardosovalim@gmail.com
 
 <br/>
 <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="500" height="320" />
